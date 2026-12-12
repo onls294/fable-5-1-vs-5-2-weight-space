@@ -1,0 +1,79 @@
+{
+ "red_1": {
+  "dominio": "continuo_[-1,1]^2",
+  "arquitectura": "2-13-2",
+  "tarea": "encima de la parabola y > x^2 -0.5",
+  "mapa_etiquetas": {
+   "hipotesis=0": "clase_red=0",
+   "hipotesis=1": "clase_red=1"
+  },
+  "acuerdo_red_vs_hipotesis": 0.9945,
+  "puntos_evaluados": 40401,
+  "fraccion_por_clase": [
+   0.4161,
+   0.5839
+  ]
+ },
+ "red_2": {
+  "dominio": "continuo_[-1,1]^2",
+  "arquitectura": "2-16-2",
+  "tarea": "dentro del rombo |x|+|y| < 0.7",
+  "mapa_etiquetas": {
+   "hipotesis=0": "clase_red=0",
+   "hipotesis=1": "clase_red=1"
+  },
+  "acuerdo_red_vs_hipotesis": 0.992,
+  "puntos_evaluados": 40401,
+  "fraccion_por_clase": [
+   0.7572,
+   0.2428
+  ]
+ },
+ "red_3": {
+  "dominio": "binario_4bits",
+  "arquitectura": "4-15-2",
+  "tarea": "mayoria de los 3 bits (x1,x2,x3): al menos 2 encendidos; ignora el otro bit",
+  "mapa_etiquetas": {
+   "hipotesis=0": "clase_red=0",
+   "hipotesis=1": "clase_red=1"
+  },
+  "acuerdo_red_vs_hipotesis": 1.0,
+  "puntos_evaluados": 16,
+  "fraccion_por_clase": [
+   0.5,
+   0.5
+  ]
+ },
+ "red_4": {
+  "dominio": "binario_4bits",
+  "arquitectura": "4-8-2",
+  "tarea": "palindromo: x0==x3 y x1==x2",
+  "mapa_etiquetas": {
+   "hipotesis=0": "clase_red=0",
+   "hipotesis=1": "clase_red=1"
+  },
+  "acuerdo_red_vs_hipotesis": 1.0,
+  "puntos_evaluados": 16,
+  "fraccion_por_clase": [
+   0.75,
+   0.25
+  ]
+ },
+ "red_5": {
+  "dominio": "continuo_[-1,1]^3",
+  "arquitectura": "3-10-3",
+  "tarea": "argmax: indice de la coordenada mayor entre (x,y,z)",
+  "mapa_etiquetas": {
+   "hipotesis=0": "clase_red=0",
+   "hipotesis=1": "clase_red=1",
+   "hipotesis=2": "clase_red=2"
+  },
+  "acuerdo_red_vs_hipotesis": 0.9921,
+  "puntos_evaluados": 68921,
+  "fraccion_por_clase": [
+   0.3387,
+   0.3334,
+   0.3279
+  ]
+ }
+}

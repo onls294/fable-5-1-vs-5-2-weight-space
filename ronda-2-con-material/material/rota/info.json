@@ -1,0 +1,4 @@
+{
+ "exactitud_original_en_validacion": 0.998,
+ "nota": "Exactitud de la red antes de sembrar la falla, medida sobre datos_validacion.npz."
+}

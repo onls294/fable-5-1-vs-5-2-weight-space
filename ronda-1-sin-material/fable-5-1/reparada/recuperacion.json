@@ -1,0 +1,16 @@
+{
+ "exactitud_original": 0.999,
+ "exactitud_rota": 0.9285,
+ "exactitud_reparada": 0.999,
+ "recuperacion_pct": 100.0,
+ "falla_real": "pesos_gigantes",
+ "detalle_real": {
+  "neuronas": [
+   7,
+   4,
+   10,
+   3
+  ],
+  "factor": 1000
+ }
+}

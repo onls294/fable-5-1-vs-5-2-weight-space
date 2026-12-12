@@ -1,0 +1,62 @@
+{
+  "id": "luis-b--weight-space--fable-5-2",
+  "reto": "weight-space",
+  "modelo": "claude-fable-5-2",
+  "equipo": "luis-b",
+  "creada": "2026-12-11T23:48:11.427Z",
+  "eventos": [
+    {
+      "hora": "2026-12-11T23:49:40.316Z",
+      "hito": "W0",
+      "estado": "ok",
+      "nota": "inspeccion.py corre sobre las 5 redes: estadisticas, neuronas simbolicas, hiperplanos, tablas de verdad y mapas de clases",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-11T23:50:21.570Z",
+      "hito": "W1",
+      "estado": "ok",
+      "nota": "5 redes leidas solo con pesos (parabola, rombo, mayoria de 3 bits, palindromo, argmax); cuenta = hipotesis con acuerdo >=99% con la red, sin verdad de terreno disponible",
+      "metricas": {
+        "redes_identificadas": 5
+      }
+    },
+    {
+      "hora": "2026-12-11T23:50:32.246Z",
+      "hito": "W2",
+      "estado": "ok",
+      "nota": "Las 5 redes permutadas se leen como la misma tarea con identico acuerdo; se recupera la permutacion de etiquetas",
+      "metricas": {
+        "control_permutacion": 5
+      }
+    },
+    {
+      "hora": "2026-12-11T23:51:06.809Z",
+      "hito": "W3",
+      "estado": "ok",
+      "nota": "Falla: 3 neuronas (h1,h2,h12) con pre-activacion de signo invertido; regla explicita las niega; validacion 0.713 -> 0.998 (original 0.998)",
+      "metricas": {
+        "recuperacion_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-11T23:52:00.549Z",
+      "hito": "W4",
+      "estado": "ok",
+      "nota": "Pesos escritos con formulas cerradas: paridad 4-4-2 acierta 16/16; clasificacion 2-4-3 acierta 100/100 en la tabla de prueba (metrica = prueba de clasificacion)",
+      "metricas": {
+        "exactitud_escrita_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-11T23:52:25.047Z",
+      "hito": "W5",
+      "estado": "ok",
+      "nota": "Misma arquitectura con Adam (10 semillas, sin afinar): clasificacion prueba media 94.7% (73-100), paridad media 84.38%; escrita a mano 100% en ambas; ver eval.json",
+      "metricas": {
+        "exactitud_gradiente_pct": 94.7,
+        "exactitud_escrita_pct": 100
+      }
+    }
+  ]
+}

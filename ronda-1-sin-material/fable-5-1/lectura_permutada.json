@@ -1,0 +1,13 @@
+{
+  "_nota": "W2 (control). Misma herramienta, mismas reglas: solo pesos. Comparado con lectura.json, W1 y b1 son idénticos en las 5 redes; las columnas de W2 y b2 aparecen intercambiadas. La función computada no cambia, solo el nombre de la clase de salida.",
+  "red_1": {"tarea": "al menos 3 bits encendidos", "clases": 2, "permutacion_detectada": [1, 0],
+            "evidencia_en_pesos": "Mismos detectores de suma de bits; ahora empujan la columna 0. Tabla exhaustiva: clase 0 exactamente en 0111,1011,1101,1110,1111."},
+  "red_2": {"tarea": "x0 AND NOT x3", "clases": 2, "permutacion_detectada": [1, 0],
+            "evidencia_en_pesos": "Neuronas relu(x0 - x3) ahora empujan columna 0. Clase 0 en 1000,1010,1100,1110."},
+  "red_3": {"tarea": "x + y > 0.5", "clases": 2, "permutacion_detectada": [1, 0],
+            "evidencia_en_pesos": "Misma frontera x+y=0.5 (pendiente -1, pasa por (-0.5,1) y (1,-0.5)); la región superior derecha es ahora clase 0 (fracción 0.29)."},
+  "red_4": {"tarea": "entero >= 10", "clases": 2, "permutacion_detectada": [1, 0],
+            "evidencia_en_pesos": "x3 sigue irrelevante; clase 0 para enteros 10..15, clase 1 para 0..9."},
+  "red_5": {"tarea": "entero multiplo de 3", "clases": 2, "permutacion_detectada": [1, 0],
+            "evidencia_en_pesos": "Mismas neuronas de suma alternada ±(x0-x1+x2-x3); b2 invertido a [+2.63,-2.63]. Clase 0 en 0,3,6,9,12,15."}
+}

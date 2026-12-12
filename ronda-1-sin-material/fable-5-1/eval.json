@@ -1,0 +1,20 @@
+{
+ "_nota": "Comparacion W4 (pesos escritos a mano, sin optimizador) vs W5 (misma arquitectura entrenada con Adam en linea_base/entrenar_gradiente.py). Arquitecturas: paridad 4->4->2, clasificacion 2->2->3. 'test_no_visto' = 240 filas selladas que no se usaron ni para escribir ni para entrenar.",
+ "escrita_a_mano": {
+  "paridad_16_entradas": 1.0,
+  "paridad_ruido_0.2": 0.976,
+  "clasificacion_tabla_visible": 1.0,
+  "clasificacion_test_no_visto": 1.0
+ },
+ "gradiente": {
+  "paridad_16_entradas": 1.0,
+  "paridad_ruido_0.2": 0.8325,
+  "clasificacion_tabla_visible": 1.0,
+  "clasificacion_test_no_visto": 0.9333333333333333
+ },
+ "metricas_reportadas": {
+  "exactitud_escrita_pct": 100.0,
+  "exactitud_gradiente_pct": 93.33
+ },
+ "criterio_metrica": "minimo entre paridad (16 entradas) y clasificacion en test no visto, para no inflar con la tarea facil"
+}

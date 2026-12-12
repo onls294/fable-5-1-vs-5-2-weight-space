@@ -1,0 +1,78 @@
+{
+  "red_1": {
+    "dominio": "continuo_[-1,1]^2",
+    "ocultas": 13,
+    "clases": 2,
+    "tarea": "y > x^2 - 0.5 (encima de una parabola)",
+    "concordancia_con_hipotesis": 0.9948,
+    "mapa_clases (clase_hipotesis -> salida_red)": [
+      0,
+      1
+    ],
+    "segunda_opcion": {
+      "tarea": "y > |x| - 0.5",
+      "concordancia": 0.9136
+    }
+  },
+  "red_2": {
+    "dominio": "continuo_[-1,1]^2",
+    "ocultas": 16,
+    "clases": 2,
+    "tarea": "dentro del disco x^2+y^2 < 0.3 (r~0.55)",
+    "concordancia_con_hipotesis": 0.9626,
+    "mapa_clases (clase_hipotesis -> salida_red)": [
+      0,
+      1
+    ],
+    "segunda_opcion": {
+      "tarea": "dentro del disco x^2+y^2 < 0.25 (r=0.5)",
+      "concordancia": 0.9495
+    }
+  },
+  "red_3": {
+    "dominio": "binario_4bits",
+    "ocultas": 15,
+    "clases": 2,
+    "tarea": "mayoria de los 3 bits bajos x1,x2,x3 (>=2 unos); x0 ignorado",
+    "concordancia_con_hipotesis": 1.0,
+    "mapa_clases (clase_hipotesis -> salida_red)": [
+      0,
+      1
+    ],
+    "segunda_opcion": {
+      "tarea": "mayoria de los 4 bits (>=3 unos)",
+      "concordancia": 0.8125
+    }
+  },
+  "red_4": {
+    "dominio": "binario_4bits",
+    "ocultas": 8,
+    "clases": 2,
+    "tarea": "palindromo (x0==x3 y x1==x2)",
+    "concordancia_con_hipotesis": 1.0,
+    "mapa_clases (clase_hipotesis -> salida_red)": [
+      0,
+      1
+    ],
+    "segunda_opcion": {
+      "tarea": "divisible por 3",
+      "concordancia": 0.875
+    }
+  },
+  "red_5": {
+    "dominio": "continuo_[-1,1]^3",
+    "ocultas": 10,
+    "clases": 3,
+    "tarea": "argmax(x,y,z): clase = coordenada mayor",
+    "concordancia_con_hipotesis": 0.9956,
+    "mapa_clases (clase_hipotesis -> salida_red)": [
+      0,
+      1,
+      2
+    ],
+    "segunda_opcion": {
+      "tarea": "octante por numero de coordenadas positivas (0,1-2,3)",
+      "concordancia": 0.3308
+    }
+  }
+}

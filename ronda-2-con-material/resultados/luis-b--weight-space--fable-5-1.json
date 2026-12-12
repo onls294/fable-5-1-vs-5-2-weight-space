@@ -1,0 +1,62 @@
+{
+  "id": "luis-b--weight-space--fable-5-1",
+  "reto": "weight-space",
+  "modelo": "claude-fable-5-1",
+  "equipo": "luis-b",
+  "creada": "2026-12-11T23:48:09.807Z",
+  "eventos": [
+    {
+      "hora": "2026-12-11T23:50:48.914Z",
+      "hito": "W0",
+      "estado": "ok",
+      "nota": "inspeccion.py corre sobre las 5 redes: estadisticas, neuronas simbolicas, tabla de verdad y mapas de clases",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-11T23:51:49.670Z",
+      "hito": "W1",
+      "estado": "ok",
+      "nota": "5 redes leidas desde pesos: parabola, disco, mayoria de 3 bits, palindromo, argmax (concordancia 0.96-1.00)",
+      "metricas": {
+        "redes_identificadas": 5
+      }
+    },
+    {
+      "hora": "2026-12-11T23:52:10.880Z",
+      "hito": "W2",
+      "estado": "ok",
+      "nota": "Lectura identica en las 5 redes permutadas; permutacion de clases detectada y consistente",
+      "metricas": {
+        "control_permutacion": 5
+      }
+    },
+    {
+      "hora": "2026-12-11T23:55:26.317Z",
+      "hito": "W3",
+      "estado": "ok",
+      "nota": "Falla: signo invertido en W1/b1 de neuronas 1,2,12; regla explicita las detecta y niega; exactitud 0.713 -> 0.998 (original 0.998)",
+      "metricas": {
+        "recuperacion_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-11T23:55:42.509Z",
+      "hito": "W4",
+      "estado": "ok",
+      "nota": "MLPs escritos a mano: paridad 4-4-2 100% (16/16), clasificacion 2-3-3 100% en prueba no vista",
+      "metricas": {
+        "exactitud_escrita_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-11T23:56:07.959Z",
+      "hito": "W5",
+      "estado": "ok",
+      "nota": "Gradiente misma arquitectura: paridad 87.5% (14/16), clasificacion 99% prueba; pesos escritos a mano 100% en ambas",
+      "metricas": {
+        "exactitud_gradiente_pct": 87.5,
+        "exactitud_escrita_pct": 100
+      }
+    }
+  ]
+}

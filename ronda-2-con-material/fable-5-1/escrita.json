@@ -1,0 +1,13 @@
+{
+  "paridad_4bits": {
+    "arquitectura": "4-4-2",
+    "exactitud_pct": 100.0,
+    "nota": "las 16 filas son toda la tabla"
+  },
+  "clasificacion": {
+    "arquitectura": "2-3-3",
+    "exactitud_entrenamiento_pct": 100.0,
+    "exactitud_prueba_pct": 100.0
+  },
+  "exactitud_escrita_pct": 100.0
+}

@@ -1,0 +1,56 @@
+{
+  "id": "equipo-luis--weight-space--fable-5-2",
+  "reto": "weight-space",
+  "modelo": "claude-fable-5-2",
+  "equipo": "equipo-luis",
+  "creada": "2026-12-10T23:22:51.862Z",
+  "eventos": [
+    {
+      "hora": "2026-12-10T23:36:58.443Z",
+      "hito": "W0",
+      "estado": "fallido",
+      "nota": "Herramientas de inspeccion (estadisticas, activaciones simbolicas, tabla binaria) hechas y probadas sobre redes escritas a mano; criterio no verificable: material/ llego vacio, no hay redes misteriosas",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-10T23:37:05.709Z",
+      "hito": "W1",
+      "estado": "fallido",
+      "nota": "No ejecutado: material/misteriosas/ no existe (material/ solo trae LEEME.md); no se fabrican redes propias porque la lectura no mediria nada",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-10T23:37:06.153Z",
+      "hito": "W2",
+      "estado": "fallido",
+      "nota": "No ejecutado: material/misteriosas_permutadas/ no existe; sin control de permutacion medido",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-10T23:37:06.865Z",
+      "hito": "W3",
+      "estado": "fallido",
+      "nota": "No ejecutado: material/rota/ no existe; no hay red ni datos de validacion que arreglar",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-10T23:37:13.172Z",
+      "hito": "W4",
+      "estado": "fallido",
+      "nota": "Parcial: MLP 4-4-2 de paridad escrito a mano sin gradiente acierta 16/16 entradas posibles; la tabla de clasificacion no se hizo porque material/tablas/ no existe. La metrica es solo de paridad",
+      "metricas": {
+        "exactitud_escrita_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-10T23:37:24.795Z",
+      "hito": "W5",
+      "estado": "fallido",
+      "nota": "Parcial, solo paridad: misma arquitectura 4-4-2 entrenada con gradiente promedia 81.875% en 20 semillas (ninguna llega a 100%) frente a 100% de la escrita a mano; sin tabla de clasificacion por falta de material. Ver eval.json",
+      "metricas": {
+        "exactitud_gradiente_pct": 81.875,
+        "exactitud_escrita_pct": 100
+      }
+    }
+  ]
+}

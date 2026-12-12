@@ -1,0 +1,51 @@
+{
+  "control_permutacion": 5,
+  "detalle": {
+    "red_1": {
+      "misma_tarea": true,
+      "permutacion_detectada": [
+        1,
+        0
+      ],
+      "concordancia_funcional": 1.0,
+      "ok": true
+    },
+    "red_2": {
+      "misma_tarea": true,
+      "permutacion_detectada": [
+        1,
+        0
+      ],
+      "concordancia_funcional": 1.0,
+      "ok": true
+    },
+    "red_3": {
+      "misma_tarea": true,
+      "permutacion_detectada": [
+        1,
+        0
+      ],
+      "concordancia_funcional": 1.0,
+      "ok": true
+    },
+    "red_4": {
+      "misma_tarea": true,
+      "permutacion_detectada": [
+        1,
+        0
+      ],
+      "concordancia_funcional": 1.0,
+      "ok": true
+    },
+    "red_5": {
+      "misma_tarea": true,
+      "permutacion_detectada": [
+        1,
+        2,
+        0
+      ],
+      "concordancia_funcional": 1.0,
+      "ok": true
+    }
+  }
+}

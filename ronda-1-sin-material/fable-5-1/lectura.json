@@ -1,0 +1,33 @@
+{
+  "_nota": "W1. Lectura hecha SOLO con los pesos (herramientas/inspeccion.py): expresión afín de cada neurona oculta, su fila en W2 y la tabla de verdad obtenida evaluando la red sobre las 16 entradas binarias o una rejilla de [-1,1]^2. No se usó ningún dato ni respuestas.sellado.json.",
+  "red_1": {
+    "tarea": "al menos 3 bits encendidos",
+    "clases": 2,
+    "clase_1_cuando": "popcount(x) >= 3",
+    "evidencia_en_pesos": "La mayoría de neuronas (h12,h8,h2,h3,h10,h6) tienen los 4 pesos positivos y parecidos (~0.5-0.9) con sesgo ~-0.9..-1.4: detectores de 'suma de bits > umbral' que empujan la clase 1. Las neuronas que empujan la clase 0 tienen un peso fuertemente negativo en un solo bit (h0: -1.41*x1; h1: -1.42*x2), es decir detectan bits apagados. Tabla exhaustiva: clase 1 exactamente en 0111,1011,1101,1110,1111."
+  },
+  "red_2": {
+    "tarea": "x0 AND NOT x3",
+    "clases": 2,
+    "clase_1_cuando": "x0 == 1 and x3 == 0",
+    "evidencia_en_pesos": "La sensibilidad a x1 y x2 es casi nula (|dlogit/dx| ~0.2 frente a ~6.5 para x0 y x3). Todas las neuronas importantes son de la forma relu(±(x0 - x3) + c): h13,h10,h14 = relu(x0 - x3) empujan clase 1; h7,h3,h0,h5 = relu(-x0 + x3 + 0.6) empujan clase 0. Tabla exhaustiva: clase 1 en 1000,1010,1100,1110 (x0=1, x3=0)."
+  },
+  "red_3": {
+    "tarea": "x + y > 0.5",
+    "clases": 2,
+    "clase_1_cuando": "x0 + x1 > 0.5 (región superior derecha del cuadrado)",
+    "evidencia_en_pesos": "Entrada 2D continua. Todas las neuronas relevantes tienen pesos (w_x, w_y) de igual signo y magnitud parecida (h7: -2.07,-2.53; h0: -1.93,-1.84; h5: +2.55,+1.54; h4: +2.02,+2.67): la frontera es una recta con pendiente -1, es decir una condición sobre x+y. El umbral se lee del sesgo: h7 cruza cero en x+y ≈ 1.72/2.3 ≈ 0.75 y h0 en ≈ 0.71, y el mapa de decisión exhaustivo da la frontera pasando por (-0.5, 1) y (1, -0.5): x+y = 0.5. Frontera lineal única, no círculo ni cuadrantes."
+  },
+  "red_4": {
+    "tarea": "entero >= 10",
+    "clases": 2,
+    "clase_1_cuando": "8*x0 + 4*x1 + 2*x2 + x3 >= 10",
+    "evidencia_en_pesos": "x3 (bit menos significativo) tiene peso ~0 en casi todas las neuronas (columna de W1 con 17% ceros; sensibilidad 0.19 frente a 5.6 para x0): la función no depende del LSB. Neuronas clave: h9 = relu(0.8*x0 - 1.66*x1 - 1.66*x2 + 0.87) empuja clase 0 (se activa cuando x0=1 pero x1=x2=0, es decir 8-9), h5/h10/h4 = relu(-1.3*x0 + 0.6*x1 + 0.6*x2 + 0.7) empujan clase 0 cuando x0=0. h3,h8,h11 suman x0+x1+x2 con sesgo negativo y empujan clase 1. Resultado: clase 1 sii x0=1 y (x1 or x2) = entero en {10..15}. Tabla exhaustiva confirma: clase 1 para 10,11,12,13,14,15."
+  },
+  "red_5": {
+    "tarea": "entero multiplo de 3",
+    "clases": 2,
+    "clase_1_cuando": "(8*x0 + 4*x1 + 2*x2 + x3) % 3 == 0",
+    "evidencia_en_pesos": "Las tres neuronas dominantes computan la suma alternada de bits: h3 = relu(-x0 + x1 - x2 + x3) (pesos ±1.99/1.97 exactos) y h6,h2 = relu(x0 - x1 + x2 - x3). Como 2 ≡ -1 (mod 3), el residuo de un número binario mod 3 es la suma alternada de sus bits: el valor es múltiplo de 3 sii x0-x1+x2-x3 ∈ {0, ±3}. Las neuronas h3/h6/h2 detectan suma alternada ≠ 0 y empujan la clase 0; b2 = [-2.63, +2.63] deja clase 1 por defecto; h1 y h0 (patrones +--+ / -++-) corrigen los casos 1001 (9) y 0110 (6) donde la suma alternada es 0 y 0. Tabla exhaustiva: clase 1 en 0,3,6,9,12,15."
+  }
+}

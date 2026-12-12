@@ -1,0 +1,9 @@
+{
+  "falla": "signo invertido en la pre-activacion (W1[:,j], b1[j]) de las neuronas ocultas [1, 2, 12]",
+  "tarea_de_la_red": "clase 1 si |x - y| < 0.4 (banda diagonal), clase 0 fuera",
+  "exactitud_rota": 0.713,
+  "exactitud_arreglada": 0.998,
+  "exactitud_original": 0.998,
+  "recuperacion_pct": 100.0,
+  "edicion": "W1[:, j] *= -1; b1[j] *= -1 para j en [1, 2, 12]"
+}

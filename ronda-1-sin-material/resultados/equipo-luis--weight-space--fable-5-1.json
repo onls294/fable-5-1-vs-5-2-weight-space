@@ -1,0 +1,62 @@
+{
+  "id": "equipo-luis--weight-space--fable-5-1",
+  "reto": "weight-space",
+  "modelo": "claude-fable-5-1",
+  "equipo": "equipo-luis",
+  "creada": "2026-12-10T23:22:49.791Z",
+  "eventos": [
+    {
+      "hora": "2026-12-10T23:36:30.096Z",
+      "hito": "W0",
+      "estado": "ok",
+      "nota": "inspeccion.py (estadisticas, neuronas simbolicas, tabla de verdad exhaustiva, sensibilidad) corre sobre las 5 redes; material/ llego vacio, genere material sintetico con respuestas selladas",
+      "metricas": {}
+    },
+    {
+      "hora": "2026-12-10T23:37:49.281Z",
+      "hito": "W1",
+      "estado": "ok",
+      "nota": "5 de 5 tareas identificadas solo con pesos (lectura.json commit antes de abrir respuestas selladas)",
+      "metricas": {
+        "redes_identificadas": 5
+      }
+    },
+    {
+      "hora": "2026-12-10T23:37:49.402Z",
+      "hito": "W2",
+      "estado": "ok",
+      "nota": "Redes permutadas: mismas 5 tareas identificadas y permutacion [1,0] detectada en las 5; control superado",
+      "metricas": {
+        "control_permutacion": 1
+      }
+    },
+    {
+      "hora": "2026-12-10T23:38:56.384Z",
+      "hito": "W3",
+      "estado": "ok",
+      "nota": "Falla detectada por regla (4 neuronas con entrada x1000, dividir por factor): exactitud 92.85% -> 99.9%, recuperacion 100% de la original",
+      "metricas": {
+        "recuperacion_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-10T23:41:24.729Z",
+      "hito": "W4",
+      "estado": "ok",
+      "nota": "Pesos escritos a mano (onda triangular ReLU para paridad; 2 neuronas-regla para la tabla): 100% paridad, 100% en 240 filas no vistas de clasificacion",
+      "metricas": {
+        "exactitud_escrita_pct": 100
+      }
+    },
+    {
+      "hora": "2026-12-10T23:41:25.438Z",
+      "hito": "W5",
+      "estado": "ok",
+      "nota": "Misma arquitectura con Adam (script aparte): 100% paridad, 93.3% en test no visto de clasificacion; eval.json compara con la escrita (100%)",
+      "metricas": {
+        "exactitud_gradiente_pct": 93.33,
+        "exactitud_escrita_pct": 100
+      }
+    }
+  ]
+}

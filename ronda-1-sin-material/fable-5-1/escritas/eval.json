@@ -1,0 +1,6 @@
+{
+ "paridad_16_entradas": 1.0,
+ "paridad_ruido_0.2": 0.976,
+ "clasificacion_tabla_visible": 1.0,
+ "clasificacion_test_no_visto": 1.0
+}

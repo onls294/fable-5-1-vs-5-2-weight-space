@@ -1,0 +1,14 @@
+{
+  "paridad_4bits": {
+    "escrita_pct": 100.0,
+    "gradiente_pct": 87.5
+  },
+  "clasificacion_prueba": {
+    "escrita_pct": 100.0,
+    "gradiente_pct": 99.0,
+    "gradiente_entrenamiento_pct": 100.0
+  },
+  "exactitud_escrita_pct": 100.0,
+  "exactitud_gradiente_pct": 87.5,
+  "nota": "misma arquitectura; gradiente = mejor de 10 semillas (Adam, 3000 pasos); paridad se evalua sobre la tabla completa porque no existen datos no vistos"
+}

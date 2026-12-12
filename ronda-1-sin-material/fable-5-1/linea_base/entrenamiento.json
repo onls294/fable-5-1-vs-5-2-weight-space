@@ -1,0 +1,13 @@
+{
+ "paridad": {
+  "oculta": 4,
+  "perdida_entrenamiento": 0.00013841413578506747,
+  "semilla": 2
+ },
+ "clasificacion": {
+  "oculta": 2,
+  "perdida_entrenamiento": 0.0015087391859392439,
+  "semilla": 1,
+  "filas_entrenamiento": 60
+ }
+}

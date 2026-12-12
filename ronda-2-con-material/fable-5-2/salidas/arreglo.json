@@ -1,0 +1,12 @@
+{
+ "neuronas_corregidas": [
+  1,
+  2,
+  12
+ ],
+ "regla": "neurona fuerte (||w||>1.5) con sesgo positivo -> negar W1[:,j] y b1[j]",
+ "exactitud_rota": 0.713,
+ "exactitud_arreglada": 0.998,
+ "exactitud_original": 0.998,
+ "recuperacion_pct": 100.0
+}

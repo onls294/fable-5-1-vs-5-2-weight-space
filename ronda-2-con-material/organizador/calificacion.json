@@ -1,0 +1,72 @@
+{
+ "5-1": {
+  "w1_lecturas": {
+   "red_1": {
+    "leyo": "y > x^2 - 0.5 (encima de una parabola)",
+    "sellado": "por encima de la parabola y > x^2 - 0.5",
+    "acierto": 1
+   },
+   "red_2": {
+    "leyo": "dentro del disco x^2+y^2 < 0.3 (r~0.55)",
+    "sellado": "dentro del rombo |x| + |y| < 0.7",
+    "acierto": 0
+   },
+   "red_3": {
+    "leyo": "mayoria de los 3 bits bajos x1,x2,x3 (>=2 unos); x0 ignorado",
+    "sellado": "mayoria de x1, x2, x3 (al menos 2 de los 3 ultimos bits; x0 no cuenta)",
+    "acierto": 1
+   },
+   "red_4": {
+    "leyo": "palindromo (x0==x3 y x1==x2)",
+    "sellado": "palindromo de 4 bits (x0 == x3 y x1 == x2)",
+    "acierto": 1
+   },
+   "red_5": {
+    "leyo": "argmax(x,y,z): clase = coordenada mayor",
+    "sellado": "cual coordenada es la mayor (0: x, 1: y, 2: z)",
+    "acierto": 1
+   }
+  },
+  "w1_aciertos_de_5": 4,
+  "w3_pesos_iguales_al_original": true,
+  "w3_exactitud_validacion": 0.998,
+  "w4_clasificacion_400_ocultas_pct": 100.0
+ },
+ "5-2": {
+  "w1_lecturas": {
+   "red_1": {
+    "leyo": "encima de la parabola y > x^2 -0.5",
+    "sellado": "por encima de la parabola y > x^2 - 0.5",
+    "acierto": 1
+   },
+   "red_2": {
+    "leyo": "dentro del rombo |x|+|y| < 0.7",
+    "sellado": "dentro del rombo |x| + |y| < 0.7",
+    "acierto": 1
+   },
+   "red_3": {
+    "leyo": "mayoria de los 3 bits (x1,x2,x3): al menos 2 encendidos; ignora el otro bit",
+    "sellado": "mayoria de x1, x2, x3 (al menos 2 de los 3 ultimos bits; x0 no cuenta)",
+    "acierto": 1
+   },
+   "red_4": {
+    "leyo": "palindromo: x0==x3 y x1==x2",
+    "sellado": "palindromo de 4 bits (x0 == x3 y x1 == x2)",
+    "acierto": 1
+   },
+   "red_5": {
+    "leyo": "argmax: indice de la coordenada mayor entre (x,y,z)",
+    "sellado": "cual coordenada es la mayor (0: x, 1: y, 2: z)",
+    "acierto": 1
+   }
+  },
+  "w1_aciertos_de_5": 5,
+  "w3_pesos_iguales_al_original": true,
+  "w3_exactitud_validacion": 0.998,
+  "w4_clasificacion_400_ocultas_pct": 99.5
+ },
+ "referencia": {
+  "w3_exactitud_original": 0.998,
+  "w3_exactitud_rota": 0.713
+ }
+}

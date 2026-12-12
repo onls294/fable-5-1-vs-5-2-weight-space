@@ -1,0 +1,6 @@
+{
+ "paridad_16_combinaciones_pct": 100.0,
+ "clasificacion_entrenamiento_pct": 100.0,
+ "clasificacion_prueba_pct": 100.0,
+ "n_prueba": 100
+}

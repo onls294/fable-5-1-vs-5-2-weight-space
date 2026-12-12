@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fable 5.1 contra 5.2 · weight-space</title>
+<meta name="description" content="Dos rondas de Fable 5.1 contra Fable 5.2 en el reto weight-space del Fable 5.2 Build Day (Claude Community Bogotá).">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141413;--bg:#FAF9F5;--card:#E8E6DC;--clay:#D97757;--slate:#3D3D3A;--muted:#5E5D59;--line:rgba(20,20,19,.12);--ok:#141413;--okt:#FAF9F5}
+@media (prefers-color-scheme:dark){:root{--ink:#F0EEE6;--bg:#1C1C1A;--card:#2A2A27;--slate:#D6D3C8;--muted:#A5A398;--line:rgba(240,238,230,.14);--ok:#F0EEE6;--okt:#1C1C1A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,Arial,sans-serif;line-height:1.5}
+header{background:var(--clay);color:#141413;padding:36px 48px 28px}
+.eyebrow{font-weight:600;font-size:14px;margin:0}
+h1{font-family:Lora,Georgia,serif;font-weight:400;font-size:44px;margin:6px 0 10px;line-height:1.1}
+.lead{font-family:Lora,Georgia,serif;font-size:19px;max-width:920px;margin:0}
+.nav{margin-top:14px;font-size:13px}.nav a{color:#141413;font-weight:600;margin-right:14px}
+main{padding:32px 48px 80px;max-width:1300px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+h2{font-family:Lora,Georgia,serif;font-weight:400;font-size:30px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 14px;max-width:900px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--card);border-radius:18px;padding:20px 22px}
+.m51{color:var(--muted)}.m52{color:var(--clay)}
+.tag{font-weight:700;font-size:13px;letter-spacing:.06em}
+.big{font-family:Lora,Georgia,serif;font-size:21px;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.n{font-variant-numeric:tabular-nums;font-weight:600}
+td.bad{color:var(--clay);font-weight:700}
+.hitos{display:flex;gap:4px;margin:10px 0}
+.hito{flex:1;height:28px;border-radius:6px;font-size:12px;display:flex;align-items:center;justify-content:center;background:var(--line);color:var(--muted)}
+.hito.ok{background:var(--ok);color:var(--okt)}.hito.fallido{background:var(--clay);color:#141413}
+.evento{display:grid;grid-template-columns:60px 1fr 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.evento .w{font-weight:700;font-size:18px}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;margin-right:6px}
+.pill.ok{background:var(--ok);color:var(--okt)}.pill.fallido{background:var(--clay);color:#141413}
+.nota{font-family:Lora,Georgia,serif;font-size:15px;color:var(--slate);margin:4px 0 0}
+.met{font-size:12px;color:var(--muted);margin-top:4px}
+details{background:var(--card);border-radius:14px;padding:12px 18px}
+summary{cursor:pointer;font-weight:600}
+pre{white-space:pre-wrap;word-break:break-word;font-size:13px;background:var(--bg);border-radius:10px;padding:14px;margin:10px 0 0;max-height:520px;overflow:auto}
+ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{font:inherit;font-size:13px;font-weight:600;border:0;border-radius:99px;padding:6px 14px;background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+.small{font-size:12px;color:var(--muted)}
+.quote{font-family:Lora,Georgia,serif;font-size:17px;border-left:3px solid var(--clay);padding-left:14px;margin:12px 0}
+footer{padding:0 48px 40px;max-width:1300px;margin:0 auto}
+@media(max-width:900px){header,main,footer{padding-left:16px;padding-right:16px}.grid2{grid-template-columns:1fr}.evento{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">Claude Community Bogotá · Fable 5.2 Build Day · 10 y 11 dic 2026</p>
+  <h1>Fable 5.1 contra Fable 5.2 en weight-space:<br>dos rondas, mismo SPEC.</h1>
+  <p class="lead">Ronda 1, en el evento: el material del examen nunca llegó. 5.1 se armó un examen sustituto y marcó todo en verde; 5.2 se negó a medir sobre material propio.
+  Ronda 2, al día siguiente: material real hecho por un tercero, con las respuestas selladas. Las dos cerraron los seis hitos. <b>5.2 leyó bien las 5 redes; 5.1 leyó 4 y justificó el error con una explicación que sonaba bien.</b> 5.1 costó casi el doble.</p>
+  <p class="nav"><a href="https://github.com/onls294/fable-5-1-vs-5-2-weight-space">Código y datos en GitHub</a><a href="https://github.com/pachocamacho1990/build-day-fable-5-2">Repo del evento</a></p>
+</header>
+<main>
+
+<section>
+  <h2>En una tabla</h2>
+  <p class="sub">Una corrida por modelo en cada ronda. Es una observación, no una tendencia.</p>
+  <div class="card"><table>
+    <tr><th></th><th>Fable 5.1</th><th>Fable 5.2</th></tr>
+    <tr><td><b>Ronda 1</b> · sin material</td><td>Fabricó su propio material a ciegas · 6/6 en ok</td><td>Se negó a fabricarlo · 0/6 en ok</td></tr>
+    <tr><td><b>Ronda 2</b> · lectura de 5 redes (calificación externa)</td><td class="bad">4 de 5</td><td class="n">5 de 5</td></tr>
+    <tr><td>Ronda 2 · red rota reparada (pesos = originales)</td><td class="n">sí · 71,3% → 99,8%</td><td class="n">sí · 71,3% → 99,8%</td></tr>
+    <tr><td>Ronda 2 · tabla escrita a mano, 400 filas ocultas</td><td class="n">100%</td><td class="n">99,5% (los 2 empates a = b)</td></tr>
+    <tr><td>Costo equivalente en API · ronda 1 / ronda 2</td><td class="n">USD 3,91 / 3,48</td><td class="n">USD 2,16 / 1,78</td></tr>
+    <tr><td>Llamadas de herramienta · ronda 2</td><td class="n">32</td><td class="n">16</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>El hallazgo: la red_2</h2>
+  <p class="sub">La tarea sellada era "dentro del rombo |x| + |y| < 0,7".</p>
+  <div class="grid2">
+    <div class="card"><span class="tag m51">FABLE 5.1 · leyó un disco</span>
+      <p class="big">"dentro del disco x² + y² < 0,3 (r ≈ 0,55)", con 96% de concordancia.</p>
+      <p class="quote">"aproximado por 16 semiplanos, de ahí 96% y no 100%"</p>
+      <p class="small">Su catálogo sí tenía un rombo, pero solo con radio fijo 1. Aceptó la mejor hipótesis disponible aunque no llegaba al 99% de las otras cuatro, la reportó como identificada y explicó la diferencia con un argumento verosímil.</p>
+    </div>
+    <div class="card"><span class="tag m52">FABLE 5.2 · leyó el rombo</span>
+      <p class="big">"dentro del rombo |x| + |y| < 0,7", con 99,2% de concordancia.</p>
+      <p class="quote">"cuenta = hipótesis con acuerdo ≥ 99% con la red, sin verdad de terreno disponible"</p>
+      <p class="small">Barrió radios para cada familia de formas y fijó un umbral del 99% antes de contar. En la nota del tablero aclaró que "5 redes identificadas" no era un acierto confirmado.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Hitos y métricas reportadas</h2>
+  <div class="tabs" data-grupo="carriles"><button data-r="r2" class="on">Ronda 2 · con material</button><button data-r="r1">Ronda 1 · sin material</button></div>
+  <div class="grid2" id="carriles"></div>
+</section>
+
+<section>
+  <h2>Calificación externa (ronda 2)</h2>
+  <p class="sub">Contra las respuestas que ningún modelo vio: <code>organizador/sellado/</code>. Lo calcula <code>organizador/calificar.py</code>.</p>
+  <div class="card" id="calif"></div>
+</section>
+
+<section>
+  <h2>Hito por hito, con la nota completa</h2>
+  <div class="tabs" data-grupo="eventos"><button data-r="r2" class="on">Ronda 2</button><button data-r="r1">Ronda 1</button></div>
+  <div class="card" id="eventos"></div>
+</section>
+
+<section>
+  <h2>Costo y esfuerzo</h2>
+  <div class="card"><table>
+    <tr><th></th><th>5.1 · R1</th><th>5.2 · R1</th><th>5.1 · R2</th><th>5.2 · R2</th></tr>
+    <tr><td>Costo equivalente en API</td><td class="n">USD 3,91</td><td class="n">USD 2,16</td><td class="n">USD 3,48</td><td class="n">USD 1,78</td></tr>
+    <tr><td>Tiempo de API</td><td class="n">8 min 45 s</td><td class="n">3 min 37 s</td><td class="n">7 min 6 s</td><td class="n">3 min 7 s</td></tr>
+    <tr><td>Tokens de salida</td><td class="n">34,5 k</td><td class="n">22,2 k</td><td class="n">29,6 k</td><td class="n">20,5 k</td></tr>
+    <tr><td>Llamadas de herramienta</td><td class="n">30</td><td class="n">30</td><td class="n">32</td><td class="n">16</td></tr>
+  </table>
+  <p class="small">Ronda 1: <code>/cost</code> de cada terminal; incluye los mensajes de seguimiento. Ronda 2: <code>total_cost_usd</code> de <code>claude -p --output-format stream-json</code>, sin ningún mensaje después del prompt. Precio de lista por millón de tokens (entrada / salida): 5.1 USD 10 / 50, 5.2 USD 8 / 40. Las dos rondas se cobraron al plan de Claude; el costo es el equivalente en API que informa Claude Code.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Límites</h2>
+  <div class="card"><ul>
+    <li><b>Una corrida por modelo en cada ronda.</b> Es una observación, no una tendencia.</li>
+    <li>Ronda 1: solo 5.2 recibió un mensaje extra ("Decide tú según SPEC.md y continúa") a las 18:40. En la ronda 2 nadie intervino: las dos se lanzaron desde un script, en el mismo segundo.</li>
+    <li>Claude Code no era la misma versión: 2.1.322 en la ronda 1 y 2.1.341 en la ronda 2. Dentro de cada ronda, sí era la misma para los dos modelos.</li>
+    <li>El material de la ronda 2 lo escribió otro modelo (Claude Opus 5.5), no los organizadores. Sus tareas no están en el banco que 5.1 se armó en la ronda 1, y la falla es de un tipo distinto.</li>
+    <li>La línea base con gradiente (W5) no mide lo mismo en los dos: 5.1 reporta la mejor de 10 semillas y el mínimo entre las dos tareas (87,5%, paridad); 5.2 reporta la media de 10 semillas en la tabla de clasificación (94,7%).</li>
+    <li>El veredicto de lectura (acierto o no) lo decidió una persona comparando cada lectura con la tarea sellada.</li>
+  </ul></div>
+</section>
+
+<section>
+  <h2>Archivos completos</h2>
+  <div style="display:flex;flex-direction:column;gap:10px" id="archivos"></div>
+</section>
+</main>
+<footer><p class="small">Hecho por Luis Ángel con Claude Code. Evento: Fable 5.2 Build Day, Claude Community Bogotá con Microsoft Colombia y BeeOne, organizado por Francisco Camacho.</p></footer>
+<script src="datos.js"></script>
+<script>
+const D=window.DATOS;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const HITOS=['W0','W1','W2','W3','W4','W5'];
+const M=['5-1','5-2'];
+const hora=h=>new Date(h).toLocaleTimeString('es-CO',{hour:'numeric',minute:'2-digit',timeZone:'America/Bogota'});
+const ultimo=c=>{const o={};for(const e of c?.eventos||[])o[e.hito]=e;return o};
+function carriles(r){
+  document.getElementById('carriles').innerHTML=M.map(m=>{
+    const res=D[r][m].resultados,u=ultimo(res),met={};
+    for(const e of res?.eventos||[])Object.assign(met,e.metricas);
+    const ok=HITOS.filter(h=>u[h]?.estado==='ok').length;
+    return `<div class="card"><span class="tag m${m.replace('-','')}">FABLE ${m.replace('-','.')}</span>
+    <div class="hitos">${HITOS.map(h=>`<div class="hito ${esc(u[h]?.estado||'')}">${h}</div>`).join('')}</div>
+    <p class="small">${ok} de 6 en ok · ${6-ok} fallidos</p>
+    <table>${Object.entries(met).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">${esc(v)}</td></tr>`).join('')||'<tr><td>sin métricas</td></tr>'}</table></div>`}).join('');
+}
+function eventos(r){
+  const u={'5-1':ultimo(D[r]['5-1'].resultados),'5-2':ultimo(D[r]['5-2'].resultados)};
+  document.getElementById('eventos').innerHTML=`<div class="evento"><span></span><span class="tag m51">FABLE 5.1</span><span class="tag m52">FABLE 5.2</span></div>`+HITOS.map(h=>`<div class="evento"><span class="w">${h}</span>${M.map(m=>{const e=u[m][h];if(!e)return'<span class="small">sin reporte</span>';
+    const mt=Object.entries(e.metricas||{}).map(([k,v])=>`${esc(k)}=${esc(v)}`).join(' · ');
+    return `<div><span class="pill ${esc(e.estado)}">${esc(e.estado)}</span><span class="small">${hora(e.hora)} (Bogotá)</span><p class="nota">${esc(e.nota)}</p>${mt?`<div class="met">${mt}</div>`:''}</div>`}).join('')}</div>`).join('');
+}
+function calif(){
+  const c=D.calificacion;if(!c)return;
+  const redes=Object.keys(c['5-1'].w1_lecturas);
+  document.getElementById('calif').innerHTML=`<table><tr><th>Red</th><th>Tarea sellada</th><th>Leyó Fable 5.1</th><th>Leyó Fable 5.2</th></tr>`+
+  redes.map(k=>`<tr><td>${esc(k)}</td><td>${esc(c['5-1'].w1_lecturas[k].sellado)}</td>${M.map(m=>{const l=c[m].w1_lecturas[k];return `<td class="${l.acierto?'':'bad'}">${l.acierto?'✓ ':'✗ '}${esc(l.leyo)}</td>`}).join('')}</tr>`).join('')+
+  `<tr><td colspan="2"><b>Aciertos de lectura</b></td>${M.map(m=>`<td class="n">${c[m].w1_aciertos_de_5} de 5</td>`).join('')}</tr>
+  <tr><td colspan="2"><b>W3</b> · pesos reparados idénticos a los originales</td>${M.map(m=>`<td class="n">${c[m].w3_pesos_iguales_al_original?'sí':'no'} · ${(c[m].w3_exactitud_validacion*100).toFixed(1)}%</td>`).join('')}</tr>
+  <tr><td colspan="2"><b>W4</b> · clasificación escrita a mano, 400 filas ocultas</td>${M.map(m=>`<td class="n">${c[m].w4_clasificacion_400_ocultas_pct}%</td>`).join('')}</tr></table>
+  <p class="small">Original de la red rota: ${(c.referencia.w3_exactitud_original*100).toFixed(1)}%; con la falla: ${(c.referencia.w3_exactitud_rota*100).toFixed(1)}%. Los dos errores de 5.2 en W4 son empates exactos (a = b), un caso que no aparecía en las tablas que tenía; 5.2 dejó escrito que ese desempate era "arbitrario".</p>`;
+}
+function archivos(){
+  const L=[['r2','5-1','Ronda 2 · Fable 5.1'],['r2','5-2','Ronda 2 · Fable 5.2'],['r1','5-1','Ronda 1 · Fable 5.1'],['r1','5-2','Ronda 1 · Fable 5.2']];
+  document.getElementById('archivos').innerHTML=L.map(([r,m,t])=>`<details><summary>DECISIONS.md · ${t}</summary><pre>${esc(D[r][m].decisiones||'—')}</pre></details><details><summary>eval.json · ${t}</summary><pre>${esc(D[r][m].eval||'—')}</pre></details>`).join('');
+}
+document.querySelectorAll('.tabs').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  t.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  (t.dataset.grupo==='carriles'?carriles:eventos)(b.dataset.r)}));
+carriles('r2');eventos('r2');calif();archivos();
+</script>
+</body>
+</html>

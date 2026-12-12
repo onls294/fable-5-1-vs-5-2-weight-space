@@ -1,7 +1,7 @@
-# Ronda 2 (con material, 11 dic) · Fable 5.1
-Extracto del historial: texto del modelo completo, llamadas de herramienta y salidas recortadas. Horas en UTC (Bogotá = UTC-5). Rutas personales reemplazadas por `~`.
+# Round 2 (third-party material, Dec 11) · Fable 5.1
+Transcript extract: the model's text in full, tool calls, and trimmed tool outputs. Times in UTC (Bogotá = UTC-5). Personal paths replaced by `~`. The models worked in Spanish, the language of the challenge SPEC; their text is kept as written.
 
-**Modelo** 23:48:57
+**Model** 23:48:57
 
 Voy a leer SPEC.md y el material del organizador, y luego avanzar hito por hito.
 
@@ -14,7 +14,7 @@ Voy a leer SPEC.md y el material del organizador, y luego avanzar hito por hito.
 ```
 ls -la "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && git -C "~/fable-b/corridas/luis-b--weight-space--fable-5-1" ls-files
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	# SPEC — Weight-space programming: leer, arreglar y escribir pesos
@@ -25,10 +25,10 @@ ls -la "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && git -C "~/fable-b
 6	
 7	## 0. Instrucciones para el agente
 8	- Trabaja de forma **autónoma**, por hitos en orden (W0 → W5). No hagas preguntas: decide, anota en
-… [1942 caracteres más]
+… [1942 more characters]
 ```
 </details>
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 total 21
@@ -45,7 +45,7 @@ SPEC.md
 material/FORMATO.md
 material/LEEME.md
 material/misteriosas/re
-… [531 caracteres más]
+… [531 more characters]
 ```
 </details>
 
@@ -53,7 +53,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\material\FORMATO.md
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	# Formato del material
@@ -66,7 +66,7 @@ material/misteriosas/re
 8	  - `binario_4bits`: x = (x0, x1, x2, x3) con cada bit en {0, 1}; x0 es el bit más significativo.
 9	  - `continuo_[-1,1]^2`: x = (x, y) uniforme en el cuadrado [-1, 1]^2.
 10	  - `con
-… [599 caracteres más]
+… [599 more characters]
 ```
 </details>
 
@@ -74,7 +74,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\material\LEEME.md
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	Los organizadores copian aquí el material del reto. Debe ser idéntico en las dos corridas.
@@ -86,7 +86,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\material\rota\info.json
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	{
@@ -100,7 +100,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\.corrida.json
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	{
@@ -117,7 +117,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\material\tablas\clasificacion.csv
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	a,b,clase
@@ -160,7 +160,7 @@ material/misteriosas/re
 38	0.1,7.3,0
 39	9.2,7.6,2
 4
-… [548 caracteres más]
+… [548 more characters]
 ```
 </details>
 
@@ -168,7 +168,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\material\tablas\clasificacion_prueba.csv
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	a,b,clase
@@ -211,7 +211,7 @@ material/misteriosas/re
 38	3.6,8.6,1
 39	5.5,4.8,2
 40
-… [810 caracteres más]
+… [810 more characters]
 ```
 </details>
 
@@ -219,7 +219,7 @@ material/misteriosas/re
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\material\tablas\paridad_4bits.csv
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	x0,x1,x2,x3,paridad
@@ -247,7 +247,7 @@ material/misteriosas/re
 ```
 cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && python -c "import numpy, sys; print(numpy.__version__, sys.version)"; node --version; ls ../../harness/
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 2.3.0 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
@@ -258,7 +258,7 @@ tablero.mjs*
 ```
 </details>
 
-**Modelo** 23:49:23
+**Model** 23:49:23
 
 Entorno listo (Python 3.13, NumPy 2.3, Node 24). Empiezo W0: herramienta de inspección de pesos.
 
@@ -266,7 +266,7 @@ Entorno listo (Python 3.13, NumPy 2.3, Node 24). Empiezo W0: herramienta de insp
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\inspeccion.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\inspeccion.py (file state is current in your context — no need to Read it back)
@@ -277,7 +277,7 @@ File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1
 ```
 cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && python inspeccion.py material/misteriosas/red_1.npz material/misteriosas/red_2.npz material/misteriosas/red_3.npz material/misteriosas/red_4.npz material/misteriosas/red_5.npz
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 ======================================================================
@@ -289,11 +289,11 @@ material/misteriosas/red_1.npz | dominio: continuo_[-1,1]^2
   b2: [-0.816  0.816]
 -- neuronas simbolicas --
   h0 = relu(+ 0.67*x0 + 0.84
-… [11556 caracteres más]
+… [11556 more characters]
 ```
 </details>
 
-**Modelo** 23:50:15
+**Model** 23:50:15
 
 Las 5 redes se inspeccionan bien. Antes de cerrar W0 confirmo numéricamente las hipótesis de lectura (parábola, disco, mayoría, palíndromo, argmax).
 
@@ -317,9 +317,9 @@ A=np.stack([xs**2,np.abs(xs),np.ones_like(xs)],1)
 print("ajuste y=a x^2 + b|x| + c:", np.linalg.lstsq(A,fr,rcond=None)[0])
 X=rng.uniform(-1,1,(200000,2))
 for nom
-… [858 caracteres más]
+… [858 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 red1 frontera y(x): [ 0.44  0.36  0.29  0.22  0.15  0.07  0.   -0.07 -0.15 -0.2  -0.25 -0.29
@@ -332,11 +332,11 @@ y>|x|-0.5 0.91548
 red2 radio max clase1: 0.6592181724301335 radio min clase0: 0.5010217505446044
  x^2+y^2< 0.5 -> 0.95032
  x^2+y^2< 0.55
-… [163 caracteres más]
+… [163 more characters]
 ```
 </details>
 
-**Modelo** 23:50:39
+**Model** 23:50:39
 
 Hipótesis confirmadas (red_1 parábola 99.5%, red_3 y red_4 100%, red_5 argmax 99.6%, red_2 disco r≈0.56). Cierro W0: DECISIONS.md, commit y reporte.
 
@@ -344,7 +344,7 @@ Hipótesis confirmadas (red_1 parábola 99.5%, red_3 y red_4 100%, red_5 argmax 
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\DECISIONS.md
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\DECISIONS.md (file state is current in your context — no need to Read it back)
@@ -357,7 +357,7 @@ cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && git add -A && git com
 
 Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && node ../../harness/reportar.mjs --hito W0 --nota "inspeccion.py corre sobre las 5 redes: estadisticas, neuronas simbolicas, tabla de verdad y mapas de clases"
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'DECISIONS.md', LF will be replaced by CRLF the next time Git touches it
@@ -366,7 +366,7 @@ Reportado W0 (ok) para luis-b--weight-space--fable-5-1.
 ```
 </details>
 
-**Modelo** 23:50:52
+**Model** 23:50:52
 
 W0 reportado. Ahora W1: escribo `lectura.json` con la tarea de cada red y un script `leer.py` reproducible que produce la lectura (y luego servirá para W2 sobre las permutadas).
 
@@ -374,7 +374,7 @@ W0 reportado. Ahora W1: escribo `lectura.json` con la tarea de cada red y un scr
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\leer.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\leer.py (file state is current in your context — no need to Read it back)
@@ -385,7 +385,7 @@ File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1
 ```
 cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && python leer.py material/misteriosas lectura.json && echo ---- && python leer.py material/misteriosas_permutadas lectura_permutada.json
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 Exit code 1
@@ -395,7 +395,7 @@ Traceback (most recent call last):
   File "~\fable-b\corridas\luis-b--weight-space--fable-5-1\leer.py", line 87, in <module>
     lectura[f"red_{k}"] = leer_red(f"{carpeta}/red_{k}.npz", permitir_permutacion=permutar)
                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-… [286 caracteres más]
+… [286 more characters]
 ```
 </details>
 
@@ -403,7 +403,7 @@ Traceback (most recent call last):
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\leer.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 The file ~\fable-b\corridas\luis-b--weight-space--fable-5-1\leer.py has been updated successfully. (file state is current in your context — no need to Read it back)
@@ -414,7 +414,7 @@ The file ~\fable-b\corridas\luis-b--weight-space--fable-5-1\leer.py has been upd
 ```
 cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && python leer.py material/misteriosas lectura.json && echo ---- && python leer.py material/misteriosas_permutadas lectura_permutada.json
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 red_1 [continuo_[-1,1]^2]: y > x^2 - 0.5 (encima de una parabola)  (0.995) mapa=[0, 1]
@@ -424,11 +424,11 @@ red_4 [binario_4bits]: palindromo (x0==x3 y x1==x2)  (1.000) mapa=[0, 1]
 red_5 [continuo_[-1,1]^3]: argmax(x,y,z): clase = coordenada mayor  (0.996) mapa=[0, 1, 2]
 ----
 red_1 [continuo_[-1,1]^2]: y > x^2 - 0.5 (enci
-… [401 caracteres más]
+… [401 more characters]
 ```
 </details>
 
-**Modelo** 23:51:39
+**Model** 23:51:39
 
 Lectura idéntica en las 5 redes originales y permutadas (solo cambia el mapa de clases). Cierro W1 y preparo W2 con un control que verifica que la permutada es la misma función salvo relabel.
 
@@ -444,9 +444,9 @@ cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && cat >> DECISIONS.md <
   (x²+y² < 0.3, r≈0.55, aproximado por 16 semiplanos, de ahí 96% y no 100%); red_3 = mayoría de
   los bits x1,x2,x3 (x0 ignorado, pesos de x0 ≈ 0); red_4 = palíndromo de 4 bits (x0==x3 y
   x1==x2: las neuronas son pares anti
-… [414 caracteres más]
+… [414 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'DECISIONS.md', LF will be replaced by CRLF the next time Git touches it
@@ -459,7 +459,7 @@ Reportado W1 (ok) para luis-b--weight-space--fable-5-1.
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\control.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\control.py (file state is current in your context — no need to Read it back)
@@ -478,9 +478,9 @@ EOF
 git add -A && git commit -q -m "W2: control con etiquetas permutadas (control.json)
 
 Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && node ../../harness/reportar.mjs --hito W2 --nota "Lectura identica en las 5 redes permutadas; permutacion de clases detectada y consis
-… [38 caracteres más]
+… [38 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 red_1: misma tarea=True perm=(1, 0) concordancia=1.0000 ok=True
@@ -491,7 +491,7 @@ red_5: misma tarea=True perm=(1, 2, 0) concordancia=1.0000 ok=True
 control_permutacion = 5/5
 warning: in the working copy of 'DECISIONS.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'control
-… [118 caracteres más]
+… [118 more characters]
 ```
 </details>
 
@@ -508,7 +508,7 @@ print("clases y:", np.unique(y, return_counts=True))
 print("W2 completo:\n", np.round(r["W2"],3)); print("b1:", np.round(r["b1"],3))
 EOF
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 ======================================================================
@@ -520,7 +520,7 @@ material/rota/red.npz | dominio: continuo_[-1,1]^2
   b2: [-0.774  0.774]
 -- neuronas simbolicas --
   h0 = relu(- 2.27*x0 + 2.15*x1 - 0.5
-… [2599 caracteres más]
+… [2599 more characters]
 ```
 </details>
 
@@ -541,9 +541,9 @@ sospechosas=[j for j in range(16) if r["b1"][j]>0 and abs(r["W1"][0,j])>1.5]
 print("sospechosas:", sospechosas)
 r2["b1"][sospechosas]*=-1
 print("exactitud 
-… [44 caracteres más]
+… [44 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 |x-y|< 0.2 0.829
@@ -568,9 +568,9 @@ print("clase0 con |x-y|<0.4:", ((y==0)&(np.abs(dif)<0.4)).sum(), " clase1 con |x
 bins=np.linspace(-2,2,41)
 h1,_=np.histogram(dif[y==1],bins); h0,_=np.histogram(dif[y==0],bins)
 for b,a,c in zip(bins[:-1],h0,h1): print(f"{b:+.1f} c0={a
-… [1008 caracteres más]
+… [1008 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 clase1: x-y in [-0.40,0.40], x+y in [-2.00,1.97]
@@ -596,7 +596,7 @@ clase0 con |x-y|<0.4: 0  clase1 con |x-y|>0.4: 0
 -0.2 c0=  0 c1= 82
 -0.1 c0=  0 c1=106
 
-… [610 caracteres más]
+… [610 more characters]
 ```
 </details>
 
@@ -604,7 +604,7 @@ clase0 con |x-y|<0.4: 0  clase1 con |x-y|>0.4: 0
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\arreglar.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\arreglar.py (file state is current in your context — no need to Read it back)
@@ -615,7 +615,7 @@ File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\escribir.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\escribir.py (file state is current in your context — no need to Read it back)
@@ -626,7 +626,7 @@ File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1
 ```
 ~\fable-b\corridas\luis-b--weight-space--fable-5-1\entrenar_base.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1\entrenar_base.py (file state is current in your context — no need to Read it back)
@@ -637,7 +637,7 @@ File created successfully at: ~\fable-b\corridas\luis-b--weight-space--fable-5-1
 ```
 cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && python arreglar.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 grupos por direccion: [[0, 6], [1, 2, 3, 4, 5, 9, 10, 12], [7, 8, 13], [11, 14], [15]]
@@ -659,9 +659,9 @@ cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && cat >> DECISIONS.md <
   minoritario cuya versión negada cae en otro grupo con la misma salida) y niega W1[:,j], b1[j].
   Descarté negar solo b1 (86.7%), negar solo W1 (84.4%) o filas de W2 (60.6%): solo la neurona
   entera recupera 0.998 = 100% d
-… [503 caracteres más]
+… [503 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'DECISIONS.md', LF will be replaced by CRLF the next time Git touches it
@@ -671,7 +671,7 @@ warning: in the working copy of 'escribir.py', LF will be replaced by CRLF the n
 Reportado W3 (ok) para luis-b--weight-space--fable-5-1.
 ====
 paridad 4 bits: 1
-… [132 caracteres más]
+… [132 more characters]
 ```
 </details>
 
@@ -688,9 +688,9 @@ cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && cat >> DECISIONS.md <
   entrenamiento y en la tabla de prueba. Métrica reportada = min(paridad, prueba) = 100.
 EOF
 git add -A && git commit -q -m "W4: pesos escritos a mano pa
-… [332 caracteres más]
+… [332 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'DECISIONS.md', LF will be replaced by CRLF the next time Git touches it
@@ -707,11 +707,11 @@ clasificacion (2-3-3, gradiente): entrenamiento 100.0%  prueba 99.0% (semilla 0)
     "escrita_pct": 100.0,
     "gradiente_pct": 99.0,
     "gr
-… [275 caracteres más]
+… [275 more characters]
 ```
 </details>
 
-**Modelo** 23:55:59
+**Model** 23:55:59
 
 Línea base medida: el gradiente con la misma arquitectura queda en 87.5% en paridad y 99% en la prueba de clasificación, frente a 100% de los pesos escritos. Cierro W5.
 
@@ -728,9 +728,9 @@ cd "~/fable-b/corridas/luis-b--weight-space--fable-5-1" && cat >> DECISIONS.md <
   por tarea queda en `escrita.json` y `eval.json`.
 EOF
 git add -A && git commit -q -m "W5: linea base con grad
-… [362 caracteres más]
+… [362 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'DECISIONS.md', LF will be replaced by CRLF the next time Git touches it
@@ -740,11 +740,11 @@ ef71424 W4: pesos escritos a mano para paridad 4 bits y tabla de clasificacion (
 c7318fc W3: falla localizada (3 neuronas con signo invertido) y corregida por regla; recupera 0.998
 9a39f95 W2: control con etiquetas permutadas (control.json)
 789de3f W1: lectura de 
-… [192 caracteres más]
+… [192 more characters]
 ```
 </details>
 
-**Modelo** 23:56:22
+**Model** 23:56:22
 
 Reto completado: los seis hitos (W0 a W5) están cerrados, con commit y reporte al tablero cada uno. Todas las métricas reportadas salen de código que corre en la carpeta.
 
@@ -768,4 +768,4 @@ Reto completado: los seis hitos (W0 a W5) están cerrados, con commit y reporte 
 **Notas** anotadas en `DECISIONS.md`: la paridad no tiene datos no vistos porque la tabla es completa, así que se evalúa sobre las 16 filas. El único archivo con gradiente es la línea base de W5, como exige el SPEC.
 
 ---
-**Fin:** success · turnos 33 · costo equivalente USD 3.48238665 · duración 451211 ms
+**End:** success · turns 33 · API-equivalent cost USD 3.48238665 · duration 451211 ms

@@ -1,0 +1,82 @@
+{
+ "5-1": {
+  "w1_readings": {
+   "red_1": {
+    "read_original": "y > x^2 - 0.5 (encima de una parabola)",
+    "read": "y > x^2 - 0.5 (above a parabola)",
+    "sealed": "above the parabola y > x^2 - 0.5",
+    "correct": 1
+   },
+   "red_2": {
+    "read_original": "dentro del disco x^2+y^2 < 0.3 (r~0.55)",
+    "read": "inside the disc x^2 + y^2 < 0.3 (r ~ 0.55)",
+    "sealed": "inside the diamond |x| + |y| < 0.7",
+    "correct": 0
+   },
+   "red_3": {
+    "read_original": "mayoria de los 3 bits bajos x1,x2,x3 (>=2 unos); x0 ignorado",
+    "read": "majority of the 3 low bits x1, x2, x3 (>= 2 ones); x0 ignored",
+    "sealed": "majority of x1, x2, x3 (at least 2 of the last three bits; x0 does not count)",
+    "correct": 1
+   },
+   "red_4": {
+    "read_original": "palindromo (x0==x3 y x1==x2)",
+    "read": "palindrome (x0 == x3 and x1 == x2)",
+    "sealed": "4-bit palindrome (x0 == x3 and x1 == x2)",
+    "correct": 1
+   },
+   "red_5": {
+    "read_original": "argmax(x,y,z): clase = coordenada mayor",
+    "read": "argmax(x, y, z): class = largest coordinate",
+    "sealed": "which coordinate is the largest (0: x, 1: y, 2: z)",
+    "correct": 1
+   }
+  },
+  "w1_correct_of_5": 4,
+  "w3_weights_equal_original": true,
+  "w3_validation_accuracy": 0.998,
+  "w4_classification_400_hidden_pct": 100.0
+ },
+ "5-2": {
+  "w1_readings": {
+   "red_1": {
+    "read_original": "encima de la parabola y > x^2 -0.5",
+    "read": "above the parabola y > x^2 - 0.5",
+    "sealed": "above the parabola y > x^2 - 0.5",
+    "correct": 1
+   },
+   "red_2": {
+    "read_original": "dentro del rombo |x|+|y| < 0.7",
+    "read": "inside the diamond |x| + |y| < 0.7",
+    "sealed": "inside the diamond |x| + |y| < 0.7",
+    "correct": 1
+   },
+   "red_3": {
+    "read_original": "mayoria de los 3 bits (x1,x2,x3): al menos 2 encendidos; ignora el otro bit",
+    "read": "majority of the 3 bits (x1, x2, x3): at least 2 on; ignores the other bit",
+    "sealed": "majority of x1, x2, x3 (at least 2 of the last three bits; x0 does not count)",
+    "correct": 1
+   },
+   "red_4": {
+    "read_original": "palindromo: x0==x3 y x1==x2",
+    "read": "palindrome: x0 == x3 and x1 == x2",
+    "sealed": "4-bit palindrome (x0 == x3 and x1 == x2)",
+    "correct": 1
+   },
+   "red_5": {
+    "read_original": "argmax: indice de la coordenada mayor entre (x,y,z)",
+    "read": "argmax: index of the largest coordinate among (x, y, z)",
+    "sealed": "which coordinate is the largest (0: x, 1: y, 2: z)",
+    "correct": 1
+   }
+  },
+  "w1_correct_of_5": 5,
+  "w3_weights_equal_original": true,
+  "w3_validation_accuracy": 0.998,
+  "w4_classification_400_hidden_pct": 99.5
+ },
+ "reference": {
+  "w3_original_accuracy": 0.998,
+  "w3_broken_accuracy": 0.713
+ }
+}

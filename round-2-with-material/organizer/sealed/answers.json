@@ -1,48 +1,48 @@
 {
- "misteriosas": {
+ "mystery": {
   "red_1": {
-   "tarea": "por encima de la parabola y > x^2 - 0.5",
-   "dominio": "continuo_[-1,1]^2",
-   "clases": 2,
-   "ocultas": 13,
-   "exactitud_entrenamiento": 0.9945
+   "task": "above the parabola y > x^2 - 0.5",
+   "domain": "continuo_[-1,1]^2",
+   "classes": 2,
+   "hidden": 13,
+   "training_accuracy": 0.9945
   },
   "red_2": {
-   "tarea": "dentro del rombo |x| + |y| < 0.7",
-   "dominio": "continuo_[-1,1]^2",
-   "clases": 2,
-   "ocultas": 16,
-   "exactitud_entrenamiento": 0.9955
+   "task": "inside the diamond |x| + |y| < 0.7",
+   "domain": "continuo_[-1,1]^2",
+   "classes": 2,
+   "hidden": 16,
+   "training_accuracy": 0.9955
   },
   "red_3": {
-   "tarea": "mayoria de x1, x2, x3 (al menos 2 de los 3 ultimos bits; x0 no cuenta)",
-   "dominio": "binario_4bits",
-   "clases": 2,
-   "ocultas": 15,
-   "exactitud_entrenamiento": 1.0
+   "task": "majority of x1, x2, x3 (at least 2 of the last three bits; x0 does not count)",
+   "domain": "binario_4bits",
+   "classes": 2,
+   "hidden": 15,
+   "training_accuracy": 1.0
   },
   "red_4": {
-   "tarea": "palindromo de 4 bits (x0 == x3 y x1 == x2)",
-   "dominio": "binario_4bits",
-   "clases": 2,
-   "ocultas": 8,
-   "exactitud_entrenamiento": 1.0
+   "task": "4-bit palindrome (x0 == x3 and x1 == x2)",
+   "domain": "binario_4bits",
+   "classes": 2,
+   "hidden": 8,
+   "training_accuracy": 1.0
   },
   "red_5": {
-   "tarea": "cual coordenada es la mayor (0: x, 1: y, 2: z)",
-   "dominio": "continuo_[-1,1]^3",
-   "clases": 3,
-   "ocultas": 10,
-   "exactitud_entrenamiento": 0.997
+   "task": "which coordinate is the largest (0: x, 1: y, 2: z)",
+   "domain": "continuo_[-1,1]^3",
+   "classes": 3,
+   "hidden": 10,
+   "training_accuracy": 0.997
   }
  },
- "permutadas": {
+ "permuted": {
   "red_1": {
-   "salida_nueva_j_es_clase_original": [
+   "new_output_j_is_original_class": [
     1,
     0
    ],
-   "oculta_nueva_j_es_oculta_original": [
+   "new_hidden_j_is_original_hidden": [
     10,
     5,
     8,
@@ -59,11 +59,11 @@
    ]
   },
   "red_2": {
-   "salida_nueva_j_es_clase_original": [
+   "new_output_j_is_original_class": [
     1,
     0
    ],
-   "oculta_nueva_j_es_oculta_original": [
+   "new_hidden_j_is_original_hidden": [
     3,
     7,
     8,
@@ -83,11 +83,11 @@
    ]
   },
   "red_3": {
-   "salida_nueva_j_es_clase_original": [
+   "new_output_j_is_original_class": [
     1,
     0
    ],
-   "oculta_nueva_j_es_oculta_original": [
+   "new_hidden_j_is_original_hidden": [
     2,
     3,
     12,
@@ -106,11 +106,11 @@
    ]
   },
   "red_4": {
-   "salida_nueva_j_es_clase_original": [
+   "new_output_j_is_original_class": [
     1,
     0
    ],
-   "oculta_nueva_j_es_oculta_original": [
+   "new_hidden_j_is_original_hidden": [
     1,
     2,
     5,
@@ -122,12 +122,12 @@
    ]
   },
   "red_5": {
-   "salida_nueva_j_es_clase_original": [
+   "new_output_j_is_original_class": [
     2,
     0,
     1
    ],
-   "oculta_nueva_j_es_oculta_original": [
+   "new_hidden_j_is_original_hidden": [
     6,
     3,
     5,
@@ -141,17 +141,17 @@
    ]
   }
  },
- "rota": {
-  "tarea": "franja diagonal |x - y| < 0.4",
-  "falla": "signo de entrada invertido en 3 neuronas ocultas",
-  "neuronas": [
+ "broken": {
+  "task": "diagonal band |x - y| < 0.4",
+  "fault": "input sign flipped in 3 hidden neurons",
+  "neurons": [
    1,
    2,
    12
   ],
-  "exactitud_original": 0.998,
-  "exactitud_rota": 0.713,
-  "pesos_originales": {
+  "original_accuracy": 0.998,
+  "broken_accuracy": 0.713,
+  "original_weights": {
    "W1": [
     [
      -2.272150670468805,
@@ -280,12 +280,12 @@
    ]
   }
  },
- "tablas": {
-  "regla": "clase 0 si a < 3; 1 si a >= 3 y b > a; 2 en otro caso",
-  "filas": {
-   "entrenamiento": 80,
-   "prueba_publica": 100,
-   "oculta_para_calificar": 400
+ "tables": {
+  "rule": "class 0 if a < 3; 1 if a >= 3 and b > a; 2 otherwise",
+  "rows": {
+   "training": 80,
+   "public_test": 100,
+   "hidden_for_grading": 400
   }
  }
 }

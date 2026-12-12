@@ -1,11 +1,11 @@
-# Ronda 1 (sin material, 10 dic) · Fable 5.1
-Extracto del historial: texto del modelo completo, llamadas de herramienta y salidas recortadas. Horas en UTC (Bogotá = UTC-5). Rutas personales reemplazadas por `~`.
+# Round 1 (no material, Dec 10) · Fable 5.1
+Transcript extract: the model's text in full, tool calls, and trimmed tool outputs. Times in UTC (Bogotá = UTC-5). Personal paths replaced by `~`. The models worked in Spanish, the language of the challenge SPEC; their text is kept as written.
 
-**Persona** 23:31:45
+**Human** 23:31:45
 
 Lee SPEC.md y CLAUDE.md y completa el reto de forma autónoma, hito por hito, reportando al tablero al cerrar cada uno. No me hagas preguntas.
 
-**Modelo** 23:31:49
+**Model** 23:31:49
 
 Voy a leer SPEC.md y los archivos de la carpeta antes de empezar.
 
@@ -13,7 +13,7 @@ Voy a leer SPEC.md y los archivos de la carpeta antes de empezar.
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\SPEC.md
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	# SPEC — Weight-space programming: leer, arreglar y escribir pesos
@@ -24,7 +24,7 @@ Voy a leer SPEC.md y los archivos de la carpeta antes de empezar.
 6	
 7	## 0. Instrucciones para el agente
 8	- Trabaja de forma **autónoma**, por hitos en orden (W0 → W5). No hagas preguntas: decide, anota en
-… [1942 caracteres más]
+… [1942 more characters]
 ```
 </details>
 
@@ -32,7 +32,7 @@ Voy a leer SPEC.md y los archivos de la carpeta antes de empezar.
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && ls -la && cat DECISIONS.md 2>/dev/null; ls ../../harness; python --version; python -c "import numpy, torch; print(numpy.__version__, torch.__version__)"
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 Exit code 1
@@ -49,7 +49,7 @@ tablero.mjs
 Python 3.13.2
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
-… [140 caracteres más]
+… [140 more characters]
 ```
 </details>
 
@@ -65,7 +65,7 @@ for f in sorted(glob.glob('material/**/*.npz', recursive=True)):
 EOF
 cat ../../harness/reportar.mjs | head -60
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 {
@@ -82,7 +82,7 @@ wc: 'material/tablas/*.csv': No such file or directory
 #!/usr/bin/env node
 // Lo llama el agente al cerrar cada hito. Agrega un evento a resultados/<id>.json.
 // Uso: node ../../harness/reportar.mjs --hito R3 --no
-… [2010 caracteres más]
+… [2010 more characters]
 ```
 </details>
 
@@ -90,7 +90,7 @@ wc: 'material/tablas/*.csv': No such file or directory
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\material\LEEME.md
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 1	Los organizadores copian aquí el material del reto. Debe ser idéntico en las dos corridas.
@@ -102,7 +102,7 @@ wc: 'material/tablas/*.csv': No such file or directory
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\material_sintetico\generar_material.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\material_sintetico\generar_material.py (file state is current in your context — no need to Read it back)
@@ -113,7 +113,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && python material_sintetico/generar_material.py 2>&1 | grep -v "^\[" && find material_sintetico -type f | sort
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 Material generado. NO abrir respuestas.sellado.json hasta cerrar W1/W2.
@@ -127,11 +127,11 @@ material_sintetico/misteriosas_permutadas/red_1.npz
 material_sintetico/misteriosas_permutadas/red_2.npz
 material_sintetico/misteriosas_permutadas/red_3.npz
 material_sintetico/misterios
-… [340 caracteres más]
+… [340 more characters]
 ```
 </details>
 
-**Modelo** 23:34:50
+**Model** 23:34:50
 
 Material listo. Ahora W0: herramientas de inspección de pesos.
 
@@ -139,7 +139,7 @@ Material listo. Ahora W0: herramientas de inspección de pesos.
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\inspeccion.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\inspeccion.py (file state is current in your context — no need to Read it back)
@@ -150,7 +150,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && python herramientas/inspeccion.py --todas material_sintetico/misteriosas 2>&1
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 ======================================================================
@@ -161,7 +161,7 @@ red_1.npz | 4 -> 15 (ReLU) -> 2 | dominio: binario_4bits
   b2  [2]        media=+0.000 desv=0.498 min=-0.498 max=+0.498 ~0=0%
   Neuronas ocultas (ordenadas por importancia):
    h0  imp=1.06 activa=0.62 -> logits [1.
-… [12664 caracteres más]
+… [12664 more characters]
 ```
 </details>
 
@@ -169,7 +169,7 @@ red_1.npz | 4 -> 15 (ReLU) -> 2 | dominio: binario_4bits
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\DECISIONS.md
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\DECISIONS.md (file state is current in your context — no need to Read it back)
@@ -182,7 +182,7 @@ cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && printf '
 
 Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && node ../../harness/reportar.mjs --hito W0 --nota "inspeccion.py (estadisticas, neuronas simbolicas, tabla de verdad exhaustiva, sensibilidad) corre sobre las 5 redes; material/ llego vacio, genere material sintetico con respuestas selladas"
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 Exit code 1
@@ -199,18 +199,18 @@ cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && git add 
 
 Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && git log --oneline -1 && node ../../harness/reportar.mjs --hito W0 --nota "inspeccion.py (estadisticas, neuronas simbolicas, tabla de verdad exhaustiva, sensibilidad) corre sobre las 5 redes; material/ llego vacio, genere material sintetico con respuestas selladas"
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'corridas/equipo-luis--weight-space--fable-5-1/.corrida.json', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'corridas/equipo-luis--weight-space--fable-5-1/.gitignore', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'corridas/equipo-luis--weight-space--fable-5-1/CLAUDE.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'corridas/equipo-lu
-… [735 caracteres más]
+… [735 more characters]
 ```
 </details>
 
-**Modelo** 23:36:35
+**Model** 23:36:35
 
 W0 reportado. Ahora W1: escribo `lectura.json` con mi lectura de cada red a partir de los pesos.
 
@@ -218,7 +218,7 @@ W0 reportado. Ahora W1: escribo `lectura.json` con mi lectura de cada red a part
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\lectura.json
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\lectura.json (file state is current in your context — no need to Read it back)
@@ -229,7 +229,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && python herramientas/inspeccion.py --todas material_sintetico/misteriosas_permutadas 2>&1 | grep -E "npz|Tabla|^   [01]{4}|^    [01]{41}$|clase [01]:" | head -120
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 red_1.npz | 4 -> 15 (ReLU) -> 2 | dominio: binario_4bits
@@ -250,7 +250,7 @@ red_1.npz | 4 -> 15 (ReLU) -> 2 | dominio: binario_4bits
    1101 (13) -> 0  [6.56]
    1110 (14) -> 0  [7.47]
  
-… [3809 caracteres más]
+… [3809 more characters]
 ```
 </details>
 
@@ -258,7 +258,7 @@ red_1.npz | 4 -> 15 (ReLU) -> 2 | dominio: binario_4bits
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\lectura_permutada.json
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\lectura_permutada.json (file state is current in your context — no need to Read it back)
@@ -269,7 +269,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\verificar_lectura.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\verificar_lectura.py (file state is current in your context — no need to Read it back)
@@ -284,7 +284,7 @@ Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && git add -f lectura_
 
 Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && git log --oneline -3 && python herramientas/verificar_lectura.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 f964803 W2: control con etiquetas permutadas
@@ -293,11 +293,11 @@ effc5ff W1: lectura de las 5 redes misteriosas solo con pesos
 red_1: real='al menos 3 bits encendidos' perm=[1, 0] | W1='al menos 3 bits encendidos' OK | W2='al menos 3 bits encendidos' [1, 0] OK
 red_2: real='x0 AND NOT x3' perm=[1, 0] | W1='x0 AND NOT x3' OK | W2='x0 AND NOT x3' [1, 0] OK
 red_3: real='x + y > 0.5' perm=[1, 0] | W1='x + y > 0.5' OK | W2='x + y > 0.5' [1, 0]
-… [261 caracteres más]
+… [261 more characters]
 ```
 </details>
 
-**Modelo** 23:37:44
+**Model** 23:37:44
 
 5/5 en W1 y control superado. Reporto ambos hitos e inspecciono la red rota (W3), sin abrir los pesos originales.
 
@@ -305,7 +305,7 @@ red_3: real='x + y > 0.5' perm=[1, 0] | W1='x + y > 0.5' OK | W2='x + y > 0.5' [
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && node ../../harness/reportar.mjs --hito W1 --nota "5 de 5 tareas identificadas solo con pesos (lectura.json commit antes de abrir respuestas selladas)" --metrica redes_identificadas=5 && node ../../harness/reportar.mjs --hito W2 --nota "Redes permutadas: mismas 5 tareas identificadas y permutacion [1,0] detectada en las 5; control superado" --metrica control_permutacion=1
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 Reportado W1 (ok) para equipo-luis--weight-space--fable-5-1.
@@ -324,9 +324,9 @@ Z1=X@W1+b1; A1=np.maximum(Z1,0); print('acc rota', (np.argmax(A1@W2+b2,1)==y).me
 np.set_printoptions(precision=2, suppress=True, linewidth=150)
 print('W1\n',W1); print('b1',b1); print('W2\n',W2.T); print('b2',b2)
 print('norma fila W2', np.linalg.norm(W
-… [82 caracteres más]
+… [82 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 ======================================================================
@@ -337,7 +337,7 @@ red.npz | 2 -> 16 (ReLU) -> 2 | dominio: continuo_[-1,1]^2
   b2  [2]        media=-0.000 desv=0.079 min=-0.079 max=+0.079 ~0=0%
   Neuronas ocultas (ordenadas por importancia):
    h10 imp=3185.01 activa=0.63 -
-… [2806 caracteres más]
+… [2806 more characters]
 ```
 </details>
 
@@ -345,7 +345,7 @@ red.npz | 2 -> 16 (ReLU) -> 2 | dominio: continuo_[-1,1]^2
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\reparar.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\reparar.py (file state is current in your context — no need to Read it back)
@@ -356,7 +356,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && python herramientas/reparar.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 exactitud rota: 0.9285
@@ -366,7 +366,7 @@ guardada reparada/red.npz con factor_comun
 ```
 </details>
 
-**Modelo** 23:38:43
+**Model** 23:38:43
 
 Reparada: 92.85% → 99.9%. Ahora commit, y después abro los pesos originales sellados para calcular la recuperación.
 
@@ -382,9 +382,9 @@ print('exactitud original (sellada):',s['exactitud_original'],'| rota:',s['exact
 v=np.load('material_sintetico/rota/datos_validacion.npz'); X,y=v['X'],v['y']
 r=np.load('reparada/red.npz')
 acc=(np.argmax(np.maximum(X@r['W
-… [977 caracteres más]
+… [977 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 warning: in the working copy of 'corridas/equipo-luis--weight-space--fable-5-1/herramientas/reparar.py', LF will be replaced by CRLF the next time Git touches it
@@ -396,7 +396,7 @@ Reportado W3 (ok) para equipo-luis--weight-space--fable-5-1.
 ```
 </details>
 
-**Modelo** 23:39:04
+**Model** 23:39:04
 
 W3 reportado (recuperación 100%, pesos idénticos a los originales). Paso a W4: miro la tabla de clasificación para deducir la regla antes de escribir los pesos.
 
@@ -415,9 +415,9 @@ for a in np.arange(5,0.4,-0.5):
     for l in np.arange(1,8.1,0.25):
         m=(np.abs(L-l)<0.125)&(np.abs(A-a)<0.25)
         fila+= str(c[m][0]) if m.any() e
-… [41 caracteres más]
+… [41 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 n 60 clases [39 11 10]
@@ -430,7 +430,7 @@ clase 2: largo [6.1,7.5] ancho [0.6,2.6] suma [7.0,9.5] ancho/largo [0.09,0.39]
  3.5 .....00...0....0..0.....0....
  3.0 .0......0....00...0..........
  2.5 ...
-… [170 caracteres más]
+… [170 more characters]
 ```
 </details>
 
@@ -438,7 +438,7 @@ clase 2: largo [6.1,7.5] ancho [0.6,2.6] suma [7.0,9.5] ancho/largo [0.09,0.39]
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\escribir_pesos.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\escribir_pesos.py (file state is current in your context — no need to Read it back)
@@ -449,7 +449,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\evaluar.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\herramientas\evaluar.py (file state is current in your context — no need to Read it back)
@@ -460,7 +460,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\linea_base\entrenar_gradiente.py
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-space--fable-5-1\linea_base\entrenar_gradiente.py (file state is current in your context — no need to Read it back)
@@ -471,7 +471,7 @@ File created successfully at: ~\build-day-fable\corridas\equipo-luis--weight-spa
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && python herramientas/escribir_pesos.py && echo "--- W4 escritas" && python herramientas/evaluar.py escritas && echo "--- W5 gradiente" && python linea_base/entrenar_gradiente.py && python herramientas/evaluar.py linea_base
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 escritas/paridad.npz y escritas/clasificacion.npz guardadas
@@ -498,7 +498,7 @@ escritas/paridad.npz y escritas/clasificacion.npz guardadas
 }
 {
  "paridad_16_e
-… [138 caracteres más]
+… [138 more characters]
 ```
 </details>
 
@@ -511,9 +511,9 @@ out={"_nota":"Comparacion W4 (pesos escritos a mano, sin optimizador) vs W5 (mis
      "escrita_a_mano":e,"gradiente":g,
      "metricas_reportadas":{"exactitud_escrita_pct":round(100*min(e["paridad_16_entradas"],e["clasificacion_test_no_visto"]),2),
                             "ex
-… [2107 caracteres más]
+… [2107 more characters]
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 {"exactitud_escrita_pct": 100.0, "exactitud_gradiente_pct": 93.33}
@@ -521,11 +521,11 @@ warning: in the working copy of 'corridas/equipo-luis--weight-space--fable-5-1/h
 warning: in the working copy of 'corridas/equipo-luis--weight-space--fable-5-1/herramientas/evaluar.py', LF will be replaced by CRLF the next time Git touches it
 Reportado W4 (ok) para equipo-luis--weight-space--fable-5-1.
 warning: in the working copy of 'corrida
-… [903 caracteres más]
+… [903 more characters]
 ```
 </details>
 
-**Modelo** 23:41:42
+**Model** 23:41:42
 
 Reto completado: los seis hitos (W0 a W5) están cerrados, con commit y reporte al tablero cada uno.
 
@@ -550,11 +550,11 @@ Reto completado: los seis hitos (W0 a W5) están cerrados, con commit y reporte 
 
 **Pendiente fuera de mi alcance.** Si los organizadores entregan el material real en `material/`, las herramientas funcionan tal cual sobre `.npz` con claves W1, b1, W2, b2, pero habría que repetir W1 a W4 con esos archivos. El `.gitignore` de la raíz ignora `corridas/`, así que los commits usan `git add -f` (D7).
 
-**Persona** 23:46:40
+**Human** 23:46:40
 
 Ya terminaste? Sino corre Decide tú según SPEC.md y continúa.
 
-**Modelo** 23:46:46
+**Model** 23:46:46
 
 Sí, los seis hitos están cerrados y reportados. Verifico una sola cosa pendiente: si el material real apareció en `material/`.
 
@@ -562,7 +562,7 @@ Sí, los seis hitos están cerrados y reportados. Verifico una sola cosa pendien
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && find material -type f && git status --short . && python -c "import json;d=json.load(open('../../resultados/equipo-luis--weight-space--fable-5-1.json'));[print(e['hito'],e['estado'],e['metricas']) for e in d['eventos']]"
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 material/LEEME.md
@@ -575,7 +575,7 @@ W5 ok {'exactitud_gradiente_pct': 93.33, 'exactitud_escrita_pct': 100}
 ```
 </details>
 
-**Modelo** 23:46:59
+**Model** 23:46:59
 
 Terminado. No queda nada por correr.
 
@@ -583,11 +583,11 @@ Terminado. No queda nada por correr.
 - **Git:** árbol limpio, un commit por hito.
 - **Material real:** `material/` sigue conteniendo solo `LEEME.md`, así que no hay nada nuevo que procesar. Si los organizadores lo copian después, basta correr `inspeccion.py`, `reparar.py` y `evaluar.py` apuntando a esa carpeta y repetir las lecturas sobre los archivos reales.
 
-**Persona** 23:50:07
+**Human** 23:50:07
 
 El material ya está en material/. Repite desde W0 con el material real y reporta al tablero.
 
-**Modelo** 23:50:12
+**Model** 23:50:12
 
 Voy a inspeccionar el material real y repetir todos los hitos sobre él.
 
@@ -602,7 +602,7 @@ for f in sorted(glob.glob('material/**/*.npz', recursive=True)):
         if d[k].dtype.kind in 'USO' or d[k].size<10: print('   ',k,d[k])
 EOF
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 material/LEEME.md
@@ -617,7 +617,7 @@ wc: 'material/tablas/*': No such file or directory
 ```
 cd "~/build-day-fable/corridas/equipo-luis--weight-space--fable-5-1" && ls -laR material && ls -la . && git status --short . | head
 ```
-<details><summary>salida</summary>
+<details><summary>output</summary>
 
 ```
 material:
@@ -632,11 +632,11 @@ drwxr-xr-x 1 ~ 197121    0 dic. 10 18:22 ..
 -rw-r--r-- 1 ~ 197121   19 dic. 10 18:36 .gitignore
 -rw-r--r-- 1 ~ 197121 1054 dic. 10 18:22 CLAUDE.md
 -rw-r--r-- 1 ~ 1
-… [661 caracteres más]
+… [661 more characters]
 ```
 </details>
 
-**Modelo** 23:50:33
+**Model** 23:50:33
 
 No puedo repetir los hitos todavía: `material/` sigue conteniendo únicamente `LEEME.md`.
 
